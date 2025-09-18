@@ -1,0 +1,15 @@
+# Ignore Jupyter notebook files
+*.ipynb
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore data folder
+data/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore hidden files and folders (starting with a dot)
+.*
+!.gitignore

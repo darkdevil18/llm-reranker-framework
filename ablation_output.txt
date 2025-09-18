@@ -1,0 +1,232 @@
+[1m[32mBookReRanker initialized successfully[0m
+[1m[32mRanking completed.[0m
+[1m[32mUser Pref: I enjoy historical fiction with strong female protagonists.[0m
+[1m[32m[95m→ Unranked List of Books:[0m
+[1m[32m    1. Abhorsen (Abhorsen, #3)[0m
+[1m[32m    2. Conviction[0m
+[1m[32m    3. A Casualty of War: A Bess Crawford Mystery[0m
+[1m[32m    4. Rise of the Zombies[0m
+[1m[32m    5. Viking One: A New Homefront Novel (The New Homefront Book 5)[0m
+[1m[32m    6. The New Age Movement and the Illuminati 666[0m
+[1m[32m    7. Os Últimos Dias da Humanidade[0m
+[1m[32m    8. Hallucinations[0m
+[1m[32m    9. Shadow Space: Poems[0m
+[1m[32m    10. Der Namensvetter[0m
+[1m[32m[0m
+[1m[32m[95m→ Ranked List of Books:[0m
+[1m[32m    1. The New Age Movement and the Illuminati 666[0m
+[1m[32m    2. Os Últimos Dias da Humanidade[0m
+[1m[32m    3. Conviction[0m
+[1m[32m    4. Der Namensvetter[0m
+[1m[32m    5. Viking One: A New Homefront Novel (The New Homefront Book 5)[0m
+[1m[32m    6. A Casualty of War: A Bess Crawford Mystery[0m
+[1m[32m    7. Shadow Space: Poems[0m
+[1m[32m    8. Abhorsen (Abhorsen, #3)[0m
+[1m[32m    9. Rise of the Zombies[0m
+[1m[32m    10. Hallucinations[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m[94m================================================================================[0m
+[1m[32m[94m→ Ablation Study:[0m
+[1m[32m[94mstarted for user preference: I enjoy historical fiction with strong female protagonists.[0m
+[1m[32m[94m================================================================================[0m
+[1m[32m[0m
+[1m[32m[95m--------------------------------------------------------------------------------[0m
+[1m[32m[95mScenario: Full System with weights: (0.6, 0.3, 0.1)[0m
+[1m[32m[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[0m
+[1m[32mRanking completed.[0m
+[1m[32mTime taken: 0.31 sec[0m
+[1m[32mTop 3 books:[0m
+[1m[32m  1. The New Age Movement and the Illuminati 666[0m
+[1m[32m  2. Os Últimos Dias da Humanidade[0m
+[1m[32m  3. Conviction[0m
+[1m[32m[0m
+[1m[32m[95m--------------------------------------------------------------------------------[0m
+[1m[32m[95mScenario: NLL Only with weights: (1.0, 0.0, 0.0)[0m
+[1m[32m[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[0m
+[1m[32mRanking completed.[0m
+[1m[32mTime taken: 0.30 sec[0m
+[1m[32mTop 3 books:[0m
+[1m[32m  1. The New Age Movement and the Illuminati 666[0m
+[1m[32m  2. Viking One: A New Homefront Novel (The New Homefront Book 5)[0m
+[1m[32m  3. Shadow Space: Poems[0m
+[1m[32m[0m
+[1m[32m[95m--------------------------------------------------------------------------------[0m
+[1m[32m[95mScenario: Genre Only with weights: (0.0, 1.0, 0.0)[0m
+[1m[32m[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[0m
+[1m[32mRanking completed.[0m
+[1m[32mTime taken: 0.30 sec[0m
+[1m[32mTop 3 books:[0m
+[1m[32m  1. Der Namensvetter[0m
+[1m[32m  2. Os Últimos Dias da Humanidade[0m
+[1m[32m  3. A Casualty of War: A Bess Crawford Mystery[0m
+[1m[32m[0m
+[1m[32m[95m--------------------------------------------------------------------------------[0m
+[1m[32m[95mScenario: Rating Only with weights: (0.0, 0.0, 1.0)[0m
+[1m[32m[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[95m-[0m
+[1m[32mRanking completed.[0m
+[1m[32mTime taken: 0.30 sec[0m
+[1m[32mTop 3 books:[0m
+[1m[32m  1. Abhorsen (Abhorsen, #3)[0m
+[1m[32m  2. Viking One: A New Homefront Novel (The New Homefront Book 5)[0m
+[1m[32m  3. Shadow Space: Poems[0m
+[1m[32mCompleted Ablation Study.[0m
+[1m[32m[0m
+[1m[32m[95m+--------------------------------+-------------+----------+------------+-------------+
+|           Book Title           | Full System | NLL Only | Genre Only | Rating Only |
++--------------------------------+-------------+----------+------------+-------------+
+| A Casualty of War: A Bess C... |      6      |    8     |     3      |      6      |
+|    Abhorsen (Abhorsen, #3)     |      8      |    10    |     5      |      1      |
+|           Conviction           |      3      |    5     |     4      |      8      |
+|        Der Namensvetter        |      4      |    7     |     1      |      7      |
+|         Hallucinations         |     10      |    9     |     7      |      5      |
+| Os Últimos Dias da Humanidade  |      2      |    4     |     2      |      4      |
+|      Rise of the Zombies       |      9      |    6     |     10     |     10      |
+|      Shadow Space: Poems       |      7      |    3     |     6      |      3      |
+| The New Age Movement and th... |      1      |    1     |     8      |      9      |
+| Viking One: A New Homefront... |      5      |    2     |     9      |      2      |
++--------------------------------+-------------+----------+------------+-------------+[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m================================================================================[0m
+[1m[32m[94mEffect of user context on ranking[0m
+[1m[32m================================================================================[0m
+[1m[32m[95m→ Books to rank:[0m
+[1m[32m    1. The Norton Anthology of World Masterpieces: Volume 1[0m
+[1m[32m    2. Arctic Labyrinth: The Quest For The Northwest Passage[0m
+[1m[32m    3. Bird, Balloon, Bear[0m
+[1m[32m    4. The Walking Dead Vol. 6: This Sorrowful Life[0m
+[1m[32m    5. How to Sell Anything to Anyone Anytime[0m
+[1m[32m    6. Musings on Wine and Other Libations[0m
+[1m[32m    7. Death Bytes[0m
+[1m[32m    8. The Bolter[0m
+[1m[32m    9. Soufi, mon amour[0m
+[1m[32m    10. The Rational Project Manager: A Thinking Team's Guide to Getting Work Done[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m[94mStarting user contexts comparison.[0m
+[1m[32m[0m
+[1m[32mRanking for Context-1 → I like books that blend mystery and thriller elements.[0m
+[1m[32mRanking completed.[0m
+[1m[32m[0m
+[1m[32mRanking for Context-2 → I enjoy historical fiction with strong female protagonists.[0m
+[1m[32mRanking completed.[0m
+[1m[32m[0m
+[1m[32mCompleted user contexts comparison.[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m[95m+--------------------------------+-----------+-----------+
+|           Book Title           | Context-1 | Context-2 |
++--------------------------------+-----------+-----------+
+| Arctic Labyrinth: The Quest... |     5     |     4     |
+|      Bird, Balloon, Bear       |     1     |     2     |
+|          Death Bytes           |     7     |     7     |
+| How to Sell Anything to Any... |     9     |     9     |
+| Musings on Wine and Other L... |    10     |    10     |
+|        Soufi, mon amour        |     3     |     3     |
+|           The Bolter           |     8     |     8     |
+| The Norton Anthology of Wor... |     2     |     1     |
+| The Rational Project Manage... |     6     |     6     |
+| The Walking Dead Vol. 6: Th... |     4     |     5     |
++--------------------------------+-----------+-----------+[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m================================================================================[0m
+[1m[32m[94mEffect of paraphrased-contexts on ranking[0m
+[1m[32m================================================================================[0m
+[1m[32m[95m→ Books to rank:[0m
+[1m[32m    1. The Man with the Twisted Lip[0m
+[1m[32m    2. Bradbury: An Illustrated Life: A Journey to Far Metaphor[0m
+[1m[32m    3. Black Cat, Volume 10[0m
+[1m[32m    4. Weeping Willow - Part One (Weeping Willow, #1)[0m
+[1m[32m    5. Gone With the Wind[0m
+[1m[32m    6. Full Circle: The Story of Air Fighting[0m
+[1m[32m    7. Tomorrow About This Time[0m
+[1m[32m    8. Hompen, En resa dit och tillbaks igen[0m
+[1m[32m    9. Trampling in the Land of Woe (The Patron Saints of Hell #1)[0m
+[1m[32m    10. Paragon Walk (Charlotte & Thomas Pitt, #3)[0m
+[1m[32m[0m
+[1m[32m[94mStarting user contexts comparison.[0m
+[1m[32m[0m
+[1m[32mRanking for original → I prefer fantasy and science fiction with strong world-building.[0m
+[1m[32mRanking completed.[0m
+[1m[32m[0m
+[1m[32mRanking for paraphrased-1 → I'm interested in immersive fantasy and sci-fi stories that build rich, detailed universes.[0m
+[1m[32mRanking completed.[0m
+[1m[32m[0m
+[1m[32mRanking for paraphrased-2 → I enjoy stories set in elaborately crafted fantasy and science fiction worlds.[0m
+[1m[32mRanking completed.[0m
+[1m[32m[0m
+[1m[32mCompleted user contexts comparison.[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m[95m+--------------------------------+----------+---------------+---------------+
+|           Book Title           | original | paraphrased-1 | paraphrased-2 |
++--------------------------------+----------+---------------+---------------+
+| Hompen, En resa dit och til... |    1     |       1       |       1       |
+|      Black Cat, Volume 10      |    2     |       2       |       3       |
+|  The Man with the Twisted Lip  |    3     |       4       |       2       |
+| Weeping Willow - Part One (... |    4     |       3       |       4       |
+|       Gone With the Wind       |    5     |       5       |       5       |
+|    Tomorrow About This Time    |    6     |       7       |       6       |
+| Bradbury: An Illustrated Li... |    7     |       9       |       8       |
+| Trampling in the Land of Wo... |    8     |       6       |       7       |
+| Paragon Walk (Charlotte & T... |    9     |       8       |       9       |
+| Full Circle: The Story of A... |    10    |      10       |      10       |
++--------------------------------+----------+---------------+---------------+[0m
+[1m[32m[0m
+[1m[32m[92m→Ranking stability check with paraphrased contexts:[0m
+[1m[32m
+[94m+-----------------+---------------+---------------+
+|     metrics     | paraphrased-1 | paraphrased-2 |
++-----------------+---------------+---------------+
+| top-3 agreement |     0.83      |      0.8      |
+|    precision    |     0.83      |      0.8      |
+|     recall      |     0.83      |      0.8      |
+|   kendall_tau   |     0.86      |     0.82      |
+|    spearman     |     0.94      |     0.92      |
+|       pir       |     0.07      |     0.09      |
++-----------------+---------------+---------------+[0m
+[1m[32m[0m
+[1m[32m[0m
+[1m[32m================================================================================[0m
+[1m[32m[94mEffect of LLMs on ranking[0m
+[1m[32m================================================================================[0m
+[1m[32m[95m→ Books to rank:[0m
+[1m[32m    1. The Norton Anthology Of English Literature, Vol. D, Romantic Period[0m
+[1m[32m    2. Hello Summer, Goodbye[0m
+[1m[32m    3. Line in the Sand[0m
+[1m[32m    4. Material World: A Global Family Portrait[0m
+[1m[32m    5. A Walk with Jane Austen: A Journey into Adventure, Love, and Faith[0m
+[1m[32m    6. Erasure[0m
+[1m[32m    7. Bring Me Home (Shattered Hearts, #4)[0m
+[1m[32m    8. Taj Mahal: Passion and Genius at the Heart of the Moghul Empire[0m
+[1m[32m    9. Lady Midnight (Die dunklen Mächte #1)[0m
+[1m[32m    10. Utopía[0m
+[1m[32m[0m
+[1m[32m[94mStarting LLM models comparison.[0m
+[1m[32mRanking with model: gpt2[0m
+[1m[32mBookReRanker initialized successfully[0m
+[1m[32mRanking completed.[0m
+[1m[32mRanking with model: openai-community/gpt2-xl[0m
+[1m[32mBookReRanker initialized successfully[0m
+[1m[32mRanking completed.[0m
+[1m[32mRanking with model: meta-llama/Llama-3.2-1B[0m
+[1m[32mBookReRanker initialized successfully[0m
+[1m[32mRanking completed.[0m
+[1m[32mCompleted LLM models comparison.[0m
+[1m[32m[0m
+[1m[32m[95m+--------------------------------+------+--------------------------+-------------------------+
+|           Book Title           | gpt2 | openai-community/gpt2-xl | meta-llama/Llama-3.2-1B |
++--------------------------------+------+--------------------------+-------------------------+
+| A Walk with Jane Austen: A ... |  6   |            6             |            5            |
+| Bring Me Home (Shattered He... |  10  |            9             |            9            |
+|            Erasure             |  4   |            3             |            2            |
+|     Hello Summer, Goodbye      |  7   |            7             |            6            |
+| Lady Midnight (Die dunklen ... |  8   |            10            |           10            |
+|        Line in the Sand        |  2   |            4             |            1            |
+| Material World: A Global Fa... |  3   |            2             |            3            |
+| Taj Mahal: Passion and Geni... |  9   |            8             |            8            |
+| The Norton Anthology Of Eng... |  5   |            5             |            4            |
+|             Utopía             |  1   |            1             |            7            |
++--------------------------------+------+--------------------------+-------------------------+[0m
